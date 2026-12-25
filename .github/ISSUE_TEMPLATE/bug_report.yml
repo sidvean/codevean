@@ -1,0 +1,71 @@
+name: Bug report
+description: Report a reproducible problem in Codevean.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Codevean. Please remove personal information, access tokens, API keys, and other secrets from screenshots or logs before attaching them.
+  - type: input
+    id: codevean-version
+    attributes:
+      label: Codevean version
+      description: The version shown in Codevean Settings or About.
+      placeholder: "e.g. 1.2.3"
+    validations:
+      required: true
+  - type: input
+    id: android-device
+    attributes:
+      label: Android version & device model
+      description: Include the Android version and phone/tablet model.
+      placeholder: "e.g. Android 14 · Samsung Galaxy A-series"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Where did the problem occur?
+      options:
+        - Code Editor
+        - Core AI Agent
+        - Veanter Terminal
+        - Git & GitHub
+        - Installation & Updates
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the actions that consistently trigger the problem.
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Expected vs Actual behavior
+      description: Explain what you expected and what happened instead.
+      placeholder: |
+        Expected:
+        ...
+
+        Actual:
+        ...
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots / logs (optional)
+      description: Drag and drop screenshots or paste relevant logs. Redact secrets and personal data first.
+      placeholder: Add optional screenshots, logs, or other diagnostic details.
+    validations:
+      required: false
