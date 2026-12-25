@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest an improvement or new capability for Codevean.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem first, then the workflow that would solve it. Keep suggestions focused and practical.
+  - type: input
+    id: summary
+    attributes:
+      label: Feature summary
+      description: A concise name for the proposed feature.
+      placeholder: "e.g. Split terminal sessions"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem it solves
+      description: What limitation, friction, or unmet need does this address?
+      placeholder: Describe the problem and who it affects.
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Proposed workflow
+      description: Explain how the feature should work from the user's perspective.
+      placeholder: |
+        1. The user opens...
+        2. They choose...
+        3. Codevean...
+    validations:
+      required: true
